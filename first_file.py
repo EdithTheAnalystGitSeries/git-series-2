@@ -1,1 +1,3 @@
-this is my first_file
+this is my first_file 
+
+print("i love git")
